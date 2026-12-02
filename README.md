@@ -60,6 +60,6 @@ Opiskelussa minuun on usein tukeuduttu tilanteissa, joissa on täytynyt ratkaist
 
 
 **Muut taidot:**
-* **Ohjelmointi ja järjestelmät:** Python (hyvä), C (alkeet), Dual-Boot-käyttöjärjestelmät, paikallinen tiedonhallinta
+* **Ohjelmointi ja järjestelmät:** Python (hyvä), C (alkeet), Dual-Boot-käyttöjärjestelmät
 * **Laitteiden käyttö ja valmistus:** Raskas kalusto, tietokoneet, FDM- ja SLA-3D-tulostimet, operaattorikunnossapito
 * **Kielet:** Suomi (hyvä), englanti (hyvä), ruotsi (tyydyttävä), japani (alkeet)
