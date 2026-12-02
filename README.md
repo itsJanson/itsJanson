@@ -2,18 +2,18 @@
 **3. vuosikurssin konetekniikan opiskelija | Mekatroniikka**
 
 * **Oppilaitos:** Oulun Yliopisto, arvioitu valmistuminen 2029
-* **Yhteystiedot:** itsJanson@pm.me
+* **Yhteystiedot:** itsjanson@pm.me
 * **Kiinnostuksen kohteet:** Koneet, mekatroniikka ja tietotekniikka
 
 ---
 
 ## Tietoja minusta
 
-Olen kolmannen vuosikurssin konetekniikan opiskelija. Valitsin alan, koska olen aina ollut kiinnostunut erilaisista koneista – ja opintojen myötä minut on erityisesti yllättänyt matemaattisten aineiden mielenkiintoisuus.
+Olen kolmannen vuosikurssin konetekniikan opiskelija. Valitsin alan, koska olen aina ollut kiinnostunut erilaisista koneista. Opintojen myötä minut on erityisesti yllättänyt matemaattisten aineiden mielenkiintoisuus.
 
-Minua kiinnostaa ymmärtää laitteiden toimintaperiaatteet kokonaisvaltaisesti aina fyysisestä rautapuolesta ja mekaniikasta ohjelmistoon ja sulautettuihin järjestelmiin asti. Tavoitteenani on valmistumisen jälkeen päästä suunnittelemaan sähkömekaanisia laitteita.
+Minua kiinnostaa ymmärtää laitteiden toimintaperiaatteet kokonaisvaltaisesti aina fyysisestä rautapuolesta, mekaniikasta, ohjelmistoon ja sulautettuihin järjestelmiin asti. Tavoitteenani on valmistumisen jälkeen päästä suunnittelemaan sähkömekaanisia laitteita.
 
-Opiskeluyhteisössä minuun on usein tukeuduttu tilanteissa, joissa on täytynyt tehdä raskaita matemaattisia laskelmia tai ratkaista haastavampia ohjelmisto- ja järjestelmäasennuksia.
+Opiskelussa minuun on usein tukeuduttu tilanteissa, joissa on täytynyt ratkaista matemaattisia laskelmia tai tehdä haastavampia ohjelmisto- ja järjestelmäasennuksia.
 
 ---
 
@@ -23,8 +23,8 @@ Opiskeluyhteisössä minuun on usein tukeuduttu tilanteissa, joissa on täytynyt
 * **Tehtävät:** Koneenosien suunnittelutyö, rakenteen mitoitus ja laskenta.
 * **Aikaansaannokset:** Suunnittelin ja mitoitin kantojyrsimen kokonaisuutena osana koneenosien suunnittelun kurssia.
 
-### Oma Dual-Boot- ja tiedonhallintajärjestelmä (Oma projekti)
-* **Tehtävät:** Käyttöjärjestelmäkokonaisuuden ja tiedontallennuksen suunnittelu sekä käyttöönotto.
+### Oma Dual-Boot-system ja paikallinen tiedonhallinta (Oma projekti)
+* **Tehtävät:** Käyttöjärjestelmäkokonaisuuden ja tiedontallennuksen asennus.
 * **Aikaansaannokset:** Asensin koneelle Dual-Boot-järjestelmän ja rakensin oman tiedontallennusratkaisun, jolla teen koulutöistä vähemmän riippuvaiset yksittäisistä pilvipalveluista ja käyttöjärjestelmistä.
 
 ### 3D-tulostus ja laitesuunnittelu (Harrastus)
@@ -52,7 +52,7 @@ Opiskeluyhteisössä minuun on usein tukeuduttu tilanteissa, joissa on täytynyt
 ## Taidot
 
 **Huipputaidot (Top 5):**
-1. Mekaniikkasuunnittelu
+1. Mekaniikkasuunnittel
 2. 3D-tulostus (FDM ja SLA)
 3. Python
 4. Sähkömekaaniset laitteet ja sulautetut järjestelmät (opintosuunta)
