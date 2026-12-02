@@ -52,7 +52,7 @@ Opiskelussa minuun on usein tukeuduttu tilanteissa, joissa on täytynyt ratkaist
 ## Taidot
 
 **Huipputaidot (Top 5):**
-1. Mekaniikkasuunnittel
+1. Mekaniikkasuunnittelu
 2. 3D-tulostus (FDM ja SLA)
 3. Python
 4. Sähkömekaaniset laitteet ja sulautetut järjestelmät (opintosuunta)
